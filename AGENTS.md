@@ -32,6 +32,8 @@ sedikit injeksi kecil.
 4. **JANGAN** ubah domain/email/sosial (`mikewilcockdesign.com`, `mike@mikewilcockdesign.com`,
    `github.com/MikeWilcock`, `linkedin.com/in/mikewilcockmcr`) kecuali diminta — biar link tetap hidup.
 5. HTML tetap memuat `/_next/image?url=…` & URL Blob (dipetakan oleh SW) — jangan "diperbaiki".
+6. Selalu verifikasi visual menggunakan screnshoot tools apakah, visual tersebut sudah sesuai, atau belum.
+7. Jika user sudah siap untuk deploy di vercel, maka analisis terlebih dahulu keseluruhan kode yang mengandung credit nama asli pemikik situs, dan rekomendasi pengantian terlebih dahulu sebelum deploy.
 
 ## Menjalankan
 - Lokal: `cd site && python3 serve.py 8080` → http://127.0.0.1:8080/
@@ -43,7 +45,7 @@ sedikit injeksi kecil.
 - `node verify_airaa.js` → cek title/hero/header/footer
 - `node verify_hero.js`  → cek glyph hero lewat `::before` content
 - `node verify2.js`      → cek semua route
-- Playwright ada di `/tmp/opencode/tools/node_modules/playwright` (install bila perlu):
+- Playwright ada di `/tmp/opencode/tools/node_modules/playwright` (bebas install di mesin user bila perlu):
   `npm --prefix /tmp/opencode/tools i playwright && npx playwright install chromium`
 
 ## Cara rebuild nama (dari capture bersih)
