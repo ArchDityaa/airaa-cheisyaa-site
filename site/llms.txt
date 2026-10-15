@@ -1,0 +1,48 @@
+# Airaa Cheisyaa
+
+> Airaa Cheisyaa is a creative developer based in Manchester, UK. Services: Websites, Shopify, Webflow and Apps. From the homepage: "I design and build websites and apps with a lot of movement in them. Startups, small businesses and fellow studios, mostly."
+
+Every page open to search engines is listed below with a short note. Each case study page has the full write-up, and https://mikewilcockdesign.com/llms-full.txt has the text of every page in one Markdown file.
+
+Key facts:
+
+- Website: https://mikewilcockdesign.com/
+- Also known as: Airaa Cheisyaa
+- Based in: Manchester, working with people anywhere
+- Toolkit: Figma, Next.js, React, TypeScript, GSAP, Payload CMS, Webflow, Shopify
+- How it usually goes: Chat, Plan, Design, Build & launch
+- Ways to work together:
+  - Fixed project (Quote on enquiry): A defined scope with a fixed price. Best for new sites, stores and apps.
+  - Ongoing support (Monthly, on enquiry): A monthly block of time for updates, new pages and improvements.
+- Budget ranges on the enquiry form: Under £3k, £3k–8k, £8k–15k, £15k+, Not sure yet
+- Contact: [mike@mikewilcockdesign.com](mailto:mike@mikewilcockdesign.com) or the enquiry form at https://mikewilcockdesign.com/contact
+- Profiles: [LinkedIn](https://www.linkedin.com/in/mikewilcockmcr/), [GitHub](https://github.com/MikeWilcock)
+- Last updated: 2026-10-12
+
+## Work
+
+- [Work](https://mikewilcockdesign.com/work)
+- [Fun Arena](https://mikewilcockdesign.com/work/fun-arena): Mobile app design & build, 2026. Role: Lead Designer / Developer. Platform: iOS & Android. A mobile app for Fun Arena, bringing bookings, events, loyalty rewards and venue information into one place. Since launch: 500+ Downloads on Google Play; 2200+ Users signed up.
+- [Digital Media Team](https://mikewilcockdesign.com/work/digital-media-team): Webflow build, 2025. Role: Lead Developer. Platform: Webflow. A new Webflow site for Digital Media Team, built around its services, case studies and content, with a CMS the team can manage without a developer. The CMS today: 27 Case studies, all on one template; 126 Articles on the blog; 13 Filter options across service and vertical.
+- [WellPaws](https://mikewilcockdesign.com/work/wellpaws): Shopify design & build, 2025. Role: Lead Designer / Developer. Platform: Shopify. A custom Shopify store for WellPaws, designed and built around its growing range of pet supplements and subscription products. By the numbers: 8 Products: a syrup and a chewable for each of four needs; 18 Collections for those eight products.
+- [ShopM2M](https://mikewilcockdesign.com/work/shopm2m): Shopify design & build, 2024. Client: M2M Menswear. Role: Lead Designer / Developer. Platform: Shopify. A Shopify store for M2M Menswear, bringing a large catalogue of designer menswear into a cleaner, easier online shopping experience. By the numbers: 1422 Products online, September 2026; 16.5k Colour and size variants; 61 Collections; 41 Countries it ships to.
+- [This Site (mikewilcockdesign.com)](https://mikewilcockdesign.com/work/portfolio): Portfolio design & build, 2026. Client: Self-initiated. Role: Designer / Developer. Platform: Next.js + Payload CMS. My own site, built around one idea: a single variable font that reacts to the cursor, the scroll and every change of page. By the numbers: 100 Lighthouse performance, desktop; 0.02 Cumulative layout shift, desktop; 19.5KB Motion and consent code, compressed; 329 Automated tests.
+
+## Services
+
+- [Services](https://mikewilcockdesign.com/services)
+- [Websites](https://mikewilcockdesign.com/services/websites): Freelance web design & development. Marketing sites and portfolios, designed and built with motion baked in. Includes: UI & UX design, Next.js build, CMS setup, Launch. Related work: Digital Media Team.
+- [Shopify](https://mikewilcockdesign.com/services/shopify): Freelance Shopify design & development. Custom Shopify themes built around your brand and products. Includes: Shopify design, Theme development, App integrations, Migrations & rebuilds. Related work: WellPaws, ShopM2M.
+- [Webflow](https://mikewilcockdesign.com/services/webflow): Freelance Webflow design & development. Webflow builds your team can edit on their own. Includes: Design or build-only, CMS collections, Interactions, Handover. Related work: Digital Media Team.
+- [Apps](https://mikewilcockdesign.com/services/apps): Freelance app design & development. Mobile app UI / UX development, from early flows to launch. Includes: UX & UI design, React Native development, APIs & integrations, Testing & launch. Related work: Fun Arena.
+
+## Pages
+
+- [Home](https://mikewilcockdesign.com/)
+- [About](https://mikewilcockdesign.com/about): Meet Airaa Cheisyaa, a Manchester-based designer and front-end developer specialising in UI/UX, web development, ecommerce, motion and interactive experiences.
+- [Contact](https://mikewilcockdesign.com/contact): Get in touch with Airaa Cheisyaa about a new website, Shopify store, Webflow build or mobile app project. Based in Manchester and working with clients anywhere.
+
+## Optional
+
+- [Full text of every page](https://mikewilcockdesign.com/llms-full.txt): the text of every page listed above, in one Markdown file
+- [Sitemap](https://mikewilcockdesign.com/sitemap.xml): every public URL, as an XML sitemap

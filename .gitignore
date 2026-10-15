@@ -1,0 +1,13 @@
+# Artefak besar — disimpan di GitHub Releases, bukan di repo
+*.zip
+
+# Sampah OS / tooling
+.DS_Store
+Thumbs.db
+desktop.ini
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/

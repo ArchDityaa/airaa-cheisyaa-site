@@ -1,0 +1,756 @@
+# Airaa Cheisyaa
+
+> Airaa Cheisyaa is a creative developer based in Manchester, UK. Services: Websites, Shopify, Webflow and Apps. From the homepage: "I design and build websites and apps with a lot of movement in them. Startups, small businesses and fellow studios, mostly."
+
+This is the full text of every page open to search engines on https://mikewilcockdesign.com/, one section per page, generated from the site's content. The shorter index is at https://mikewilcockdesign.com/llms.txt. Images and videos appear as their descriptions.
+
+Key facts:
+
+- Website: https://mikewilcockdesign.com/
+- Also known as: Airaa Cheisyaa
+- Profiles: [LinkedIn](https://www.linkedin.com/in/mikewilcockmcr/), [GitHub](https://github.com/MikeWilcock)
+- Last updated: 2026-10-12
+
+## Home
+
+URL: https://mikewilcockdesign.com/
+
+### Airaa Cheisyaa
+
+I design and build websites and apps with a lot of movement in them. Startups, small businesses and fellow studios, mostly.
+
+Design, Build, Motion, Shopify, Webflow, Next.js, Apps
+
+### Selected work
+
+- [Fun Arena](https://mikewilcockdesign.com/work/fun-arena): Mobile app design & build, 2026
+- [WellPaws](https://mikewilcockdesign.com/work/wellpaws): Shopify design & build, 2025
+- [ShopM2M](https://mikewilcockdesign.com/work/shopm2m): Shopify design & build, 2024
+- [Digital Media Team](https://mikewilcockdesign.com/work/digital-media-team): Webflow build, 2025
+
+### Hello
+
+I'm Airaa. I design and build websites and apps that *move, respond* and feel good to use. Designed in Figma, built in code, made in **Manchester.**
+
+### What I do
+
+- [Websites](https://mikewilcockdesign.com/services/websites): Marketing sites and portfolios, designed and built with motion baked in.
+- [Shopify](https://mikewilcockdesign.com/services/shopify): Custom Shopify themes built around your brand and products.
+- [Webflow](https://mikewilcockdesign.com/services/webflow): Webflow builds your team can edit on their own.
+- [Apps](https://mikewilcockdesign.com/services/apps): Mobile app UI / UX development, from early flows to launch.
+
+## Work
+
+URL: https://mikewilcockdesign.com/work
+
+- [Fun Arena](https://mikewilcockdesign.com/work/fun-arena): Mobile app design & build, Lead Designer / Developer, 2026
+- [Digital Media Team](https://mikewilcockdesign.com/work/digital-media-team): Webflow build, Lead Developer, 2025
+- [WellPaws](https://mikewilcockdesign.com/work/wellpaws): Shopify design & build, Lead Designer / Developer, 2025
+- [ShopM2M](https://mikewilcockdesign.com/work/shopm2m): Shopify design & build, Lead Designer / Developer, 2024
+- [This Site (mikewilcockdesign.com)](https://mikewilcockdesign.com/work/portfolio): Portfolio design & build, Designer / Developer, 2026
+
+## Case study: Fun Arena
+
+URL: https://mikewilcockdesign.com/work/fun-arena
+
+- Type: Mobile app design & build
+- Role: Lead Designer / Developer
+- Platform: iOS & Android
+- Year: 2026
+- Links: [App Store](https://apps.apple.com/gb/app/fun-arena-uk/id6788805664), [Google Play](https://play.google.com/store/apps/details?id=com.digitalmediateam.funarena)
+
+### Overview
+
+A mobile app for Fun Arena, bringing bookings, events, loyalty rewards and venue information into one place.
+
+Fun Arena is an indoor inflatable play arena at Burscough Aerodrome, with a restaurant, a bar for hire and party packages alongside the soft play.
+
+The events run from toddler sensory sessions to adult takeovers, pancakes and pyjamas, and snowball fights with elves.
+
+What I did: UX flows, UI design, Prototyping, App build
+
+Image: Fun Arena app UI pulled apart into cards: welcome header, quick links, What's On events and a 1 hour pass booking card
+
+Image: Fun Arena app My Rewards screen on a phone, showing loyalty tiers from Ready for Take Off to Sky Explorer and Frequent Flyer
+
+### The app
+
+I took the app from early UX flows through UI design and build, with the main job being to make repeat visits quicker for parents. Customers can book sessions, see what’s on, manage rewards and keep the useful bits of Fun Arena in one place on iOS and Android.
+
+Around those sit the smaller things: gift cards, the menu, the play waiver, special offers and birthday party packages, plus notifications for new events and offers.
+
+### Home screen
+
+**Book first, browse later**
+
+The first thing under the welcome is one button: Book Your Tickets. Below it, four tiles for gift cards, the menu, the waiver and offers, then What's On by month and the birthday packages.
+
+Four tabs along the bottom, Home, Events, Info and Account, and that's the whole map.
+
+Image: Fun Arena app home screen on a phone, with Book Your Tickets, gift cards, menu, offers, What's On and birthday packages
+
+### How it works
+
+- **Booking in a few taps**: Pick a date, pick a session, book. The session page says who it's for (4+, or over 3ft) above the Book Now button. The confirmation arrives with the points, and the booking is there to show on arrival.
+- **Tiers you can see**: New members start at Ready for Take Off, with 50% off a first booking. Sky Explorer, at 500 points, brings a free tea or coffee (a QR code at the counter), and Frequent Flyer, at 1,000, a free after-school session. Locked tiers stay in view with the points they need. The names are aviation themed; the venue is on an aerodrome.
+- **Offers that explain themselves**: Each offer says what it covers and when it ends. Codes show when they've been used or have expired, the free hot drink shows its every-30-days rule, and a reminder goes out before a discount runs out.
+- **Room for the family**: Children can be added to an account for a little treat around their birthday. Inviting a friend from the home screen earns you both 50 points.
+
+Image: Four Fun Arena app screens side by side: home, a 1 hour pass booking page, My Rewards loyalty tiers and Discounts & Offers
+
+### The build
+
+It runs on iPhone, iPad and Android, back to iOS 15.1 and Android 7.0.
+
+Built in React Native with Expo and TypeScript, so iOS and Android ship from one codebase. Firebase handles the backend: Authentication for sign-in (email, Apple, Google), Firestore for account data and Cloud Functions for points, discount codes and deletions. Events, offers and gift cards come from Contentful.
+
+Bookings go through the venue's existing ROLLER checkout, opened in-app with the member's email pre-filled. When ROLLER confirms payment it calls a webhook on the app's backend, which matches the booking to the member, records it in their account and credits one point per pound, all within moments of paying.
+
+Each account keeps the points, tier, membership card and bookings together, behind a sign-up with email verification. Data is encrypted in transit, and anyone can ask for theirs to be deleted.
+
+### Launch
+
+**Two launches, three updates**
+
+Android went first, on 12 July. iPhone and iPad followed ten days later, and the first fix was out the next day.
+
+1. **Flows, design and build** (24 May 2026): Early UX flows, then UI design and prototypes, then the build.
+2. **Live on Google Play** (12 Jul 2026): The first release, on Android.
+3. **Live on the App Store** (22 Jul 2026): Version 1.0, on iPhone and iPad.
+4. **First fixes** (23 Jul 2026): 1.0.1: a fix for iPads that could stop responding after sign-in, a more reliable sign-up and email verification, and easier referral sharing.
+5. **Discount check** (11 Aug 2026): 1.0.3: a one-time mobile check when someone claims a discount, so offers stay fair.
+6. **Rewards polish** (1 Sep 2026): 1.0.4: booking celebrations, invite a friend from the home screen, clearer reward codes and a reminder before a discount expires.
+
+### Since launch
+
+- 500+ Downloads on Google Play
+- 2200+ Users signed up
+
+### Outcome
+
+A simple, useful mobile app that puts bookings, events and rewards in one place, giving customers a quicker way to plan every visit.
+
+## Case study: Digital Media Team
+
+URL: https://mikewilcockdesign.com/work/digital-media-team
+
+- Type: Webflow build
+- Role: Lead Developer
+- Platform: Webflow
+- Year: 2025
+- Links: [Visit site](https://www.digitalmediateam.co.uk/)
+
+### Overview
+
+A new Webflow site for Digital Media Team, built around its services, case studies and content, with a CMS the team can manage without a developer.
+
+I was the developer on this one. The design was by Regan Prestwood, a member of the Digital Media Team staff. The look is theirs. The build, and how easy the site is to run, are mine, so that's what this page covers.
+
+What I did: Webflow build, CMS structure, Interactions & motion, Team handover
+
+Image: Digital Media Team case studies filtered by vertical, with Furniture selected and an Otty card showing revenue up 286%
+
+Image: Digital Media Team site on a phone, with a full-screen fashion video still and the word Fashion, on a bold red background
+
+### The build
+
+Most of the work was in making a fairly content-heavy agency site stay easy to run. I built the responsive site in Webflow, set up reusable CMS collections for case studies and articles, and added the interactions and motion without making editing a pain.
+
+Every case study runs on one template: an intro and service tags, a 'What we set out to do' slider, the brief, the strategy and the results. Each one also carries a headline result, and that's the line its card shows on the homepage, the case studies page and under other case studies.
+
+The pieces inside a case study are CMS content too. Tags, slides and results are lists the team fills in, not blocks of text someone has to lay out by hand.
+
+Image: Digital Media Team homepage in a desktop browser, showing a collage of fashion and lifestyle campaign imagery
+
+### Under the bonnet
+
+- **Filters that look after themselves**: The case studies page filters by service and by vertical, using Finsweet Attributes on the Webflow CMS, with a Load More button. Tag a case study once and it lands under the right filters.
+- **Sliders on CMS lists**: Services, case studies, client logos and the latest articles all sit in Swiper sliders, and every one of them is a CMS list. The homepage changes when the team publishes, not when I do.
+- **Motion that stays out of the way**: Lenis handles the smooth scrolling and Webflow Interactions do the rest, with an autoplay video to open the homepage. None of it asks anything of the person editing.
+- **Classes you can read**: Custom classes are mostly BEM (cs-card__stat, footer__column--company-details), with a few u- utilities for type and containers. Not glamorous, but the next person to open the Designer can find their way round.
+
+### Small world
+
+One of the six service pages sells web design and development, and its hero puts ShopM2M on a laptop.
+
+That's another of my builds, so below is a site I built showing off a store I built. It has its own case study here too.
+
+Image: Digital Media Team web design landing page hero with Webflow and Shopify logos, and the M2M Menswear site on a laptop
+
+### Handover
+
+The real test of a site like this is how rarely anyone needs the developer.
+
+Case studies and articles are CMS items with their place on the site already decided, so adding one means filling in a form, not building a page.
+
+### The CMS today
+
+- 27 Case studies, all on one template
+- 126 Articles on the blog
+- 13 Filter options across service and vertical
+
+### RESULT
+
+A flexible Webflow site that gives the team room to grow, publish and evolve the brand without relying on a developer for every change.
+
+## Case study: WellPaws
+
+URL: https://mikewilcockdesign.com/work/wellpaws
+
+- Type: Shopify design & build
+- Role: Lead Designer / Developer
+- Platform: Shopify
+- Year: 2025
+- Links: [Visit site](https://wellpaws.com/)
+
+### Overview
+
+A custom Shopify store for WellPaws, designed and built around its growing range of pet supplements and subscription products.
+
+WellPaws makes supplements for cats and dogs, covering four needs: calming, gut health and immunity, joints, and skin and allergy. Each need has a syrup and a chewable, and the shop sells across the UK.
+
+The brand leans on vets, on videos from real owners and on the founder's dog, Alfie. One homepage banner puts the pitch plainly: goodbye tablets and powders. The rest of the site has to back that up.
+
+What I did: UI design, Custom Shopify theme, Product page system, Launch support
+
+Image: WellPaws Calming Care Syrup feature on navy, headed Calm, in every drop, with three benefits and a £15.00 shop button
+
+Image: WellPaws homepage on a phone, with the Hello WellPaws hero of a woman treating a golden retriever, and Syrups and Chewables links
+
+### The store
+
+The products have a lot to explain, so the job was to make the science and benefits easy to scan without losing the personality of the brand. I designed the UI and built a flexible Shopify theme with reusable sections, product templates and subscription journeys the team can keep updating as the range grows.
+
+Eight products sounds like a small shop, but they sit in 18 collections. Each need is split for cats, for dogs and for both, with more by format and by pet. Six category pills near the top of the homepage cover the main ways in: syrups, chewables and the four needs.
+
+The theme sits on Dawn, Shopify's own base theme, with custom sections on top. Collection pages finish with a row of articles from the WellPaws blog, so the reading is a scroll away from the products.
+
+Image: WellPaws Shopify homepage in a desktop browser, with the Goodbye Tablets & Powders hero and pet supplement category buttons
+
+### Us vs them
+
+**Six rows, one argument**
+
+Straight after the category pills comes a comparison table: WellPaws against other brands, six rows deep. Vet recommended, clinically proven ingredients, better absorption than tablets and powders, and so on.
+
+A table is blunt, which is the point. It reads in one glance, on the way down to the products.
+
+Image: WellPaws homepage: a woman giving a golden retriever a treat, category links and a WellPaws versus other brands table
+
+### Product pages
+
+**The product page does the explaining**
+
+- **Sized to the pet**: Four weight bands cover pets from under 10kg to 45kg, and each shows how long a bottle lasts, from 60 days down to 15. Pick one and the page fills in the daily serving and the cost per day, then sets the subscription to deliver on the same cycle.
+- **Fireworks before valerian**: Further down, the page starts from what owners deal with: fireworks, travel, barking when left alone. Each is matched to the two ingredients aimed at it, then comes a strip of signs to watch for, such as tail down or hiding.
+- **What's inside**: Each of the five ingredients gets a card and one plain sentence. The exact amounts per 10ml and the dose by body weight sit with the product details up top.
+- **Subscriptions, spelt out**: Subscriptions run through Loop, and the terms sit with the option: edit, skip or cancel any time, with free UK delivery.
+
+Image: WellPaws Chewables & Syrups product row: four pet supplements at 50% off, including Bone & Joint and Calming Care
+
+### Motion and mobile
+
+One section gets to show off: a 3D Calming Care bottle that turns as you scroll, revealing three benefits on the way down.
+
+Three.js is not small, so it stays out of the theme's main scripts. The section imports it, and the model, only where it is used. Rendering pauses once the bottle is off screen, and with reduced motion on, the idle drift stops and the benefits simply show.
+
+Below 900px the section stops pinning. The bottle sits above the copy and turns slowly on its own, and all three benefits show at once. On phones, the category pills cut down to two: syrups and chewables.
+
+### Outcome
+
+A Shopify experience that makes a growing range of pet supplements easier to understand, easier to shop and much easier for the team to manage.
+
+### By the numbers
+
+- 8 Products: a syrup and a chewable for each of four needs
+- 18 Collections for those eight products
+
+## Case study: ShopM2M
+
+URL: https://mikewilcockdesign.com/work/shopm2m
+
+- Client: M2M Menswear
+- Type: Shopify design & build
+- Role: Lead Designer / Developer
+- Platform: Shopify
+- Year: 2024
+- Links: [Visit site](https://www.shopm2m.com/)
+
+### Overview
+
+A Shopify store for M2M Menswear, bringing a large catalogue of designer menswear into a cleaner, easier online shopping experience.
+
+M2M Menswear is a family-run shop in Southport that has been selling menswear for over 60 years. The current owners took it on in 2016, and this is its online shop.
+
+The stock is mostly designer labels: Boss, Paul & Shark, Barbour, Gant, Paul Smith and around twenty more. So the label comes first. Brands comes before Clothing in the menu, has its own row on the homepage and sits above the product name on every card.
+
+The shop is open seven days a week, and the site leans on that: free collection in Southport is one of the three promises under the hero.
+
+What I did: UI design, Shopify theme build, Collection templates, Performance tuning
+
+Image: M2M Menswear Bugatti product cards above a product page with colour and size options and an Add To Cart button
+
+Image: M2M Menswear homepage on a phone, with a Summer Sale up to 50% off hero showing two models on a beach
+
+### The build
+
+With a lot of brands, categories and seasonal stock, navigation and product discovery had to do most of the heavy lifting. I designed and built flexible Shopify collection and product templates, with a strong mobile experience and a structure that can handle the catalogue as it changes.
+
+It's a custom theme, not one from the theme store. The designers row, category tiles and product lists are sections shared between the homepage, brand pages and product pages, and the team can add, move or drop them in the theme editor.
+
+Nearly every product comes in colour and size, and menswear sizing is not one system. On a single brand page the size filter runs from S to XXXL, through collar sizes 14.5 to 20, to trouser waists in short, regular and long legs.
+
+Image: M2M Menswear Discover Our Designers brand slider above Shop Now tiles for T-shirts, footwear and shirts
+
+### Design decisions
+
+- **Designers in one line**: Discover Our Designers is one row of outlined brand names that scrolls sideways over a thin custom scrollbar. Ten labels take one line, not a wall of logos, and the same row closes each brand page, so the way out of one brand is into the next.
+- **Tiles that step forward**: Category tiles are 5:4 photos under a 40% dark wash, so white type reads on any shot. On hover the photo settles back as the text comes forward. On smaller screens the grid becomes a slider, not a long stack.
+- **Brand pages start in stock**: Each brand page opens with the label's own story, plus the current offer where there is one, and the products start filtered to what's in stock. Filters cover price, size, colour, category and brand, and Load More keeps you on one page.
+- **Colour, then size**: On the product page colour and size are two rows of buttons, not one long dropdown. Sizes that aren't available in the chosen colour stay on screen, greyed out, rather than disappearing.
+
+### Campaigns
+
+**Built for the next sale**
+
+Sales and seasons come round quickly, so each hero slide takes its own phone image: 21:9 on a desktop, a tall 4:6 crop on a phone. That way a campaign doesn't turn up on a phone as a squashed banner.
+
+The announcement bar rotates the current offers, and cards show the was price and a percentage off. That matters here: in September 2026, about three quarters of the catalogue was marked down.
+
+Image: M2M Menswear Shopify homepage in a desktop browser, with a 15% off first order hero featuring two models in T-shirts
+
+### By the numbers
+
+- 1422 Products online, September 2026
+- 16.5k Colour and size variants
+- 61 Collections
+- 41 Countries it ships to
+
+### Outcome
+
+A cleaner Shopify experience built around discovery, helping customers navigate a large designer menswear catalogue without the store ever feeling overwhelming.
+
+## Case study: This Site (mikewilcockdesign.com)
+
+URL: https://mikewilcockdesign.com/work/portfolio
+
+- Client: Self-initiated
+- Type: Portfolio design & build
+- Role: Designer / Developer
+- Platform: Next.js + Payload CMS
+- Year: 2026
+
+### Overview
+
+My own site, built around one idea: a single variable font that reacts to the cursor, the scroll and every change of page.
+
+Writing up your own site is a bit like reviewing your own cooking, so I've kept this to what it does, how it's built and the numbers.
+
+What I did: UI design, Motion system, Next.js build, CMS structure
+
+Image: The accent blue page-transition cover with the WORK title and a (Next) label
+
+Image: The full-screen menu open on a phone: Home, Work, About, Services and Contact
+
+### The type
+
+Archivo has a width axis as well as weight, so one font can go from narrow and heavy to wide and light.
+
+Display type rests at width 70 and weight 800. Near the cursor, titles widen towards 125 and thin towards 260, then ease back. In the hero, the pull reaches 420 pixels from the cursor.
+
+Scroll reveals and page-change titles use the same move, starting wide and light and settling.
+
+Wider letters make longer lines, so the site notes where each line breaks at rest and holds those breaks while it stretches.
+
+- Video: Hero letters stretching towards the cursor: Screen recording: the AIRAA CHEISYAA letters widen and thin as the cursor passes, then the See the work button pulls towards it
+- Image: Page change: the Work cover: The page-transition cover in the accent blue, with the WORK title built letter by letter
+
+### The engine
+
+The only motion dependency is Lenis, for the smooth scroll. Everything else is one frame loop and the browser's own animation API.
+
+One loop is easier to control and cheaper to run. It never reads the layout mid-frame, writes mostly transforms, opacity and font settings, and skips letters that are off screen and changes too small to see.
+
+It runs on elapsed time rather than frame counts, so a 120Hz screen moves at the same speed as a 60Hz one. There's a test for that.
+
+### Interactions
+
+**The bits that move**
+
+- **First load**: A counter runs to 100, then the accent box around the w in my name fills the screen and lands on the logo. About 2.7 seconds, once a visit, and a click speeds it up.
+- **Page changes**: Accent bars cover the page while the next title builds letter by letter. About 1.7 seconds all in, down from 2.8.
+- **Cursor**: A ring that fills with a word (View, Open, Next) over links, and turns to an outline on small buttons so it never covers their words.
+- **Hover card**: A card follows the pointer down the work list, leaning with your speed and cross-fading between covers.
+- **Statement**: A pinned paragraph that lights up word by word as you scroll. Screen readers get it whole.
+- **Easter eggs**: Type "tea". Or click the logo five times, quickly, and watch the accent change across the whole site.
+
+- Video: First load: Screen recording of the first-load intro: the name builds, a counter runs to 100 and the accent box fills the screen before landing on the logo
+- Video: Page changes: Screen recording: See the work plays the accent page transition to the Work list, then WellPaws opens with its own transition
+- Video: Service tiles: Screen recording: the service tiles fill with the accent colour from the bottom as the cursor moves across them
+- Video: Hover card: Screen recording: a project card follows the cursor down the Selected work list, leaning with its speed and changing cover per row
+- Video: Pinned statement: Screen recording: the pinned homepage statement lights up word by word while scrolling
+- Video: Five clicks on the logo: Screen recording: clicking the logo five times cycles the site accent colour from blue to pink, orange, lime and back
+
+### Accessibility
+
+Motion is optional here. With reduced motion switched on, the site keeps the design and drops the movement.
+
+No smooth scroll, intro or stretching. The statement arrives fully lit, links change page without the cover, the normal cursor stays and videos wait for a click.
+
+Split headings keep one plain copy, so screen readers get words, not letters. Nothing stays hidden if JavaScript never starts, and the faint grey on form labels and placeholders now passes contrast at 4.92:1, up from 2.78:1.
+
+Image: The homepage statement fully lit: I'm Airaa. I design and build websites and apps that move, respond and feel good to use
+
+- Image: On a phone: Three phone screens of the site: the homepage hero, the Work list and the WellPaws case study
+- Video: Phone menu into a page change: Screen recording on a phone: the menu opens, Work is tapped and the page transition plays to the Work list
+- Image: Contact form: The contact page: Say hi, with chips for what you need and your budget, and name, email and message fields
+
+### The CMS
+
+Pages and case studies are built from sections in Payload, so a new case study, this one included, is a draft rather than a deploy.
+
+There are 34 section types, 19 of them for case studies. Each keeps its content apart from its layout and style settings, and has a thumbnail in the picker.
+
+It started from my own Payload boilerplate, which brought autosaving drafts and click-to-edit live preview. Motion switches off in preview, so nothing moves while I edit.
+
+- Image: The Work page: The Work page in a browser window on the accent blue, listing Fun Arena, Digital Media Team, WellPaws and ShopM2M
+- Video: Work as a list or a grid: Screen recording: the Work page switches from a list to a grid of project cards and back
+
+Archivo, Next.js, Payload CMS, Lenis, Postgres, Vercel
+
+### Process
+
+**How it came together**
+
+The design files were exported on 23 September. The build took 50 commits, from that evening to the early hours of the 27th.
+
+1. **Foundations** (23 Sep): Content model, sections, the motion engine from the prototype, deploy set-up.
+2. **Publishing** (24 Sep): Share cards, image sizes, the title line lock, bulk editing, extra sections.
+3. **Search and audit** (25 Sep): Structured data, a sitemap, audit fixes, motion timed by the clock.
+4. **Fixes and analytics** (26 Sep): A Safari fix, GA4 behind consent, transitions that survive a reload.
+5. **Refinement** (27 Sep): A shorter intro with a skip, faster transitions, an accessibility pass.
+
+### By the numbers
+
+- 100 Lighthouse performance, desktop
+- 0.02 Cumulative layout shift, desktop
+- 19.5KB Motion and consent code, compressed
+- 329 Automated tests
+
+### Performance
+
+It's a lot of movement for not much code.
+
+The Lighthouse figures are the homepage on desktop, measured on 27 September; on a throttled phone it scored between 85 and 94 across three runs, with the largest element painting in 3 to 3.6 seconds. The homepage ships under 180KB of compressed JavaScript, and nothing third-party loads before you accept cookies.
+
+### What's next
+
+The design had letters breathing on touch screens too. I kept them still, because a stretch there can push a word onto the next line.
+
+So next: a touch version that behaves, and a faster phone score.
+
+## Services
+
+URL: https://mikewilcockdesign.com/services
+
+Four things I do a lot of. Most projects end up being a mix.
+
+- [Websites](https://mikewilcockdesign.com/services/websites): Custom websites designed and developed from scratch, combining thoughtful UI and UX with fast, responsive front-end development. Usually built with Next.js and a flexible CMS that makes the finished site easy to manage. Tags: UI / UX design, Next.js build, Payload CMS, Animation.
+- [Shopify](https://mikewilcockdesign.com/services/shopify): Shopify stores designed and developed around your brand, products and customers. From custom theme development to migrations and integrations, everything is built to make the store easier to shop and easier to manage. Tags: Shopify design, Theme development, App integrations, Migrations & rebuilds.
+- [Webflow](https://mikewilcockdesign.com/services/webflow): Webflow websites designed and developed from scratch, or built from an existing design. Clean CMS structures, responsive development and custom interactions without making the finished site difficult for your team to manage. Tags: Design or build-only, CMS collections, Interactions, Handover.
+- [Apps](https://mikewilcockdesign.com/services/apps): Mobile apps designed and developed from the first user flow through to launch. I handle UX, UI and React Native development to create polished cross-platform apps for iOS and Android. Tags: UX & UI design, React Native development, APIs & integrations, Testing & launch.
+
+### How it usually goes
+
+1. **Chat**: A call to talk through what you need, who it’s for and when.
+2. **Plan**: A clear scope, timeline and fixed quote, so nothing is a surprise.
+3. **Design**: Layouts and motion in Figma, shared early and often.
+4. **Build & launch**: Built, tested on real devices, launched, and handed over.
+
+### Ways to work together
+
+- **Fixed project** (Quote on enquiry): A defined scope with a fixed price. Best for new sites, stores and apps.
+- **Ongoing support** (Monthly, on enquiry): A monthly block of time for updates, new pages and improvements.
+
+## Service: Websites
+
+URL: https://mikewilcockdesign.com/services/websites
+
+Custom websites designed and developed from scratch, combining thoughtful UI and UX with fast, responsive front-end development. Usually built with Next.js and a flexible CMS that makes the finished site easy to manage.
+
+### What's included
+
+- **UI & UX design**: Layouts, typography and interactions designed in Figma around your content, users and goals.
+- **Next.js build**: Fast, responsive front-end development with motion, interactions and accessibility considered from the start.
+- **CMS setup**: A flexible CMS structured around your content, giving you control without needing a developer for every update.
+- **Launch**: Responsive testing, analytics, technical SEO and deployment taken care of before the site goes live.
+
+### FREELANCE WEB DESIGN & DEVELOPMENT
+
+#### Websites designed properly, then built properly.
+
+I’m a freelance web designer and developer based in Manchester, working with businesses and agencies on custom websites that need more than an off-the-shelf template. I handle both the UI/UX design and front-end development, so the original idea carries through into the finished site.
+
+Most custom website projects are built with Next.js, with a CMS such as Payload where it makes sense. That gives you a fast, modern website with clean development underneath and an editing experience that does not require touching code.
+
+I can work on the full process from initial structure and website design through to development and launch, or slot into an existing project where you already have branding, content or designs ready to go.
+
+Video: Screen recording of mikewilcockdesign.com in a browser window: the kinetic homepage hero, the page transition into Work, and hover previews on the project list
+
+### Questions
+
+**Questions about custom websites**
+
+#### How much does a website cost in the UK?
+
+A custom website from me typically costs **£3k–£7k (+VAT)**, priced as a fixed quote once we've agreed the scope. The main things that move the price are the number of page templates, how much content the CMS needs to manage, and how much animation and interaction is involved. Send a rough brief through the contact form and I'll come back with a few questions and a rough idea of cost.
+
+#### How long does it take to build a website?
+
+A custom website usually takes **3 - 6 weeks** from the first call to launch, depending mainly on the number of page templates and how quickly content and feedback come back. The timeline is agreed in the plan before work starts, and covers design in Figma, the Next.js build, testing on real devices and launch.
+
+#### What is a bespoke website, and why not use a template?
+
+A bespoke website is designed and built from scratch around your content and goals, rather than adapted from a theme made for everyone. It costs more than a template upfront, and suits businesses whose content, brand or interactions don't fit a ready-made theme. I'm a Manchester-based web designer and developer: I design the layouts, typography and interactions in Figma, then build them in Next.js, with no leftover template code to work around. The homepage of this site scores 100 for Lighthouse performance on desktop and ships under 180KB of compressed JavaScript.
+
+#### Can I update my website myself?
+
+I set up a CMS such as Payload around your content, so pages, text and images are edited in forms rather than code. On this site, pages are built from sections that keep their content apart from their layout, and a new case study starts as a draft with a live preview before it goes out, with no developer or code deploy needed.
+
+#### Should my website be built with Next.js, Webflow or WordPress?
+
+Next.js suits a fully bespoke site, Webflow suits a team that wants to manage its site in a visual builder, and WordPress makes sense when a site depends on a particular plugin. I usually build custom websites in Next.js with Payload CMS, so there's no theme or plugin stack to work around. If your team would rather work visually, I also design and build Webflow websites.
+
+#### How much does website maintenance cost?
+
+Ongoing support from me is a monthly block of time for updates, new pages and improvements, priced **£35 / hour** to fit how much you need with a minimum of 5 hours per month. Day-to-day content edits happen in the CMS, so support time goes on the jobs that genuinely need a developer.
+
+#### Will my new website show up on Google?
+
+Yes. The sites I build launch with the technical SEO in place: page titles and descriptions, structured data and an XML sitemap, as on this site. Getting indexed is the easy part; ranking for competitive searches takes useful content and links built up over time.
+
+### Related work
+
+- [Digital Media Team](https://mikewilcockdesign.com/work/digital-media-team): Webflow build, 2025
+
+## Service: Shopify
+
+URL: https://mikewilcockdesign.com/services/shopify
+
+Shopify stores designed and developed around your brand, products and customers. From custom theme development to migrations and integrations, everything is built to make the store easier to shop and easier to manage.
+
+### What's included
+
+- **Shopify design**: Custom ecommerce UI and UX designed around your brand, catalogue and how your customers actually shop.
+- **Theme development**: Flexible Shopify theme development with reusable sections your team can manage through the theme editor.
+- **App integrations**: Subscriptions, reviews, email marketing, payments and other Shopify apps integrated cleanly into the store.
+- **Migrations & rebuilds**: Products, customers, redirects and content moved from Shopify or another ecommerce platform without unnecessary disruption.
+
+### FREELANCE SHOPIFY DESIGN & DEVELOPMENT
+
+#### Custom Shopify stores without the template feel.
+
+I work as a freelance Shopify designer and developer, helping ecommerce brands create stores that feel specific to them rather than another variation of the same theme. That can mean a completely new Shopify design and build, a custom theme, or improving an existing store that has outgrown its current setup.
+
+My Shopify development work covers custom Liquid theme development, reusable sections, product and collection templates, app integrations, subscriptions, migrations and responsive ecommerce design. I also pay close attention to performance, conversion journeys and technical SEO while building.
+
+Based in Manchester, I work directly with brands as well as agencies looking for freelance Shopify development support. Projects can cover the full design and build or development from an existing Figma design.
+
+Video: Screen recording of two Shopify stores: filtering the M2M Menswear catalogue by size and brand, then choosing a pet size on WellPaws to update the daily serving, delivery cycle and cost per day
+
+### Questions
+
+**Shopify questions, answered.**
+
+#### How much does a Shopify website cost in the UK?
+
+A custom Shopify store from me typically costs **£5k–£8k (+VAT)**, priced as a fixed quote once the scope is agreed. The main cost drivers are whether the store needs a fully custom theme or custom sections on an existing theme such as Dawn, the size of the catalogue, subscriptions, app integrations and any migration from another platform. Shopify bills its plan and app fees to the store owner separately.
+
+#### What are Shopify's monthly fees in the UK?
+
+Shopify charges a monthly plan fee, card processing fees on every sale, and a subscription for each paid app you add. Current UK prices are on [Shopify's pricing page](https://www.shopify.com/uk/pricing); the bigger plans charge lower card rates, and using a payment provider other than Shopify Payments adds a Shopify transaction fee on top. Most small stores don't need Shopify Plus, which is aimed at high-volume brands. Apps are the cost people forget: `WellPaws`, for example, runs its subscriptions through Loop.
+
+#### Shopify or WooCommerce: which is better for a small business?
+
+Shopify is the better choice for most small UK brands, because hosting, security, checkout and platform updates are handled for you. WooCommerce is a free WordPress plugin, so you look after hosting, updates and plugin compatibility yourself, or pay someone to. It can make sense if your business already runs on WordPress and wants to keep everything there. Otherwise, Shopify lets your team spend its time on products and customers rather than servers.
+
+#### Do you build custom Shopify themes or customise existing ones?
+
+Both: fully custom Shopify themes, or custom sections built on an existing theme such as Dawn, depending on what the store needs. `ShopM2M`, the online shop for M2M Menswear in Southport, runs on a custom theme rather than one from the theme store, with brand-first navigation and filters for price, size, colour, category and brand. WellPaws sits on Dawn, Shopify's own base theme, with custom sections, product templates and subscription journeys on top.
+
+#### How long does it take to build a Shopify store?
+
+A new Shopify store usually takes **4 - 6 weeks** from the first call to launch, and the timeline is agreed in the plan before work starts. It depends mostly on how many templates the design needs, how big the catalogue is, and whether products and customers are coming across from another platform. ShopM2M, with 1,422 products and 16.5k colour and size variants, needed a size filter that runs from S to XXXL through collar sizes to trouser waists.
+
+#### Can we manage sections and products ourselves in Shopify?
+
+Yes. Sections are added, reordered and edited in Shopify's theme editor without a developer, while products, collections, discounts and orders stay in the normal Shopify admin. I build sections so your team can rearrange them without breaking anything: on ShopM2M, each campaign hero slide takes its own phone image alongside the desktop one, so a sale never turns up on a phone as a squashed banner.
+
+### Related work
+
+- [WellPaws](https://mikewilcockdesign.com/work/wellpaws): Shopify design & build, 2025
+- [ShopM2M](https://mikewilcockdesign.com/work/shopm2m): Shopify design & build, 2024
+
+## Service: Webflow
+
+URL: https://mikewilcockdesign.com/services/webflow
+
+Webflow websites designed and developed from scratch, or built from an existing design. Clean CMS structures, responsive development and custom interactions without making the finished site difficult for your team to manage.
+
+### What's included
+
+- **Design or build-only**: A complete Webflow design and build, or development from Figma files you already have.
+- **CMS collections**: Structured CMS collections for case studies, articles, services, team members and other repeatable content.
+- **Interactions**: Webflow interactions and custom GSAP animation where the native tools are not enough.
+- **Handover**: A clean editor experience, walkthrough and guidance so your team can confidently manage the site after launch.
+
+### FREELANCE WEBFLOW DESIGN & DEVELOPMENT
+
+#### Webflow development that stays easy to manage.
+
+I’m a freelance Webflow designer and developer based in Manchester, building responsive marketing websites for brands, businesses and agencies. I can take a Webflow project from the first wireframe through to launch, or work as a build-only Webflow developer from an existing Figma design.
+
+Projects can include custom Webflow development, CMS architecture, responsive layouts, interactions, GSAP animation and reusable components. The aim is to get the detail and motion right without creating a site that becomes difficult to edit once it has been handed over.
+
+I also work with agencies that need freelance Webflow development capacity for individual projects, whether that means handling the complete build or focusing on the more technical interactions and CMS work.
+
+Video: Screen recording of the Digital Media Team Webflow site: filtering case studies by service and vertical, scrolling the grid and hovering the Fun Arena case study
+
+### Questions
+
+**Webflow questions, answered.**
+
+#### Webflow or WordPress: which is better?
+
+Webflow is the better fit for most marketing and brand sites, because design, CMS and hosting sit in one place and there are no plugins to update. WordPress is more flexible when a site depends on a particular plugin, but that flexibility comes with ongoing updates and maintenance. For a fully bespoke build with a custom CMS, I also offer Next.js websites.
+
+#### What is Webflow, and who is it for?
+
+Webflow is a visual website builder with a built-in CMS and hosting, used to create custom sites without starting from a template. It suits marketing teams, brands and studios who want a site that looks bespoke but can be updated without a developer. It gives full control over layout and styling, and where Webflow's own interactions run out, I add custom GSAP animation.
+
+#### How much does a Webflow website cost?
+
+A Webflow website from me typically costs **£3k–£5k (+VAT)** for design and build, **£2k** for build-only, priced as a fixed quote once the scope is set. Costs rise with the number of page templates, the CMS collections needed, and how much custom interaction or animation is involved. Hosting is paid to Webflow separately: publishing on your own domain needs a paid site plan, listed on [Webflow's pricing page](https://webflow.com/pricing).
+
+#### Webflow or Framer: which should I use?
+
+Webflow is the better choice when the CMS does real work, such as filtered case studies or a large blog, while Framer is quicker for small, design-led sites. The Digital Media Team site I built runs 27 case studies and 126 articles from CMS collections, with every case study on one template. Filters sort them by service and vertical across 13 options, so tagging a case study once puts it under the right filters.
+
+#### Is Webflow good for SEO?
+
+Yes. Webflow outputs clean HTML and lets you set page titles, meta descriptions, alt text and 301 redirects, with an automatic sitemap and no plugins. How the site is built matters more: a sensible heading structure, CMS collections with their own SEO fields, and pages that stay quick once animation is added.
+
+#### Can you build a Webflow site from my Figma designs?
+
+Yes, I work build-only from existing designs as well as design and build. The Digital Media Team site was designed by DMT's own designer and built by me: CMS collections, filtering, sliders on CMS lists, and smooth scrolling alongside Webflow Interactions, with tidy class names your team can follow. I'm a freelance Webflow developer based in Manchester, UK, working with brands, design studios and agencies anywhere.
+
+#### How will my team update the Webflow site after launch?
+
+Your team edits text, images and CMS items directly in Webflow, with layouts and styles left as designed. On Digital Media Team, a new case study or article is a CMS item whose place on the site is already set, so publishing one means filling in a form rather than building a page, and the homepage sliders update on their own. Every build ends with a handover so your team can edit on their own.
+
+#### Is Webflow good for ecommerce, or should I use Shopify?
+
+Webflow Ecommerce can work for a small, content-led shop, but when selling is the site's main job, Shopify is usually the better platform. Shopify is built for checkout, subscriptions, larger catalogues and a wide range of ecommerce apps, while Webflow suits sites where content and brand come first. I build on both, so you get a straight answer rather than whichever platform I happen to know. More on [Shopify design and development](https://mikewilcockdesign.com/services/shopify).
+
+### Related work
+
+- [Digital Media Team](https://mikewilcockdesign.com/work/digital-media-team): Webflow build, 2025
+
+## Service: Apps
+
+URL: https://mikewilcockdesign.com/services/apps
+
+Mobile apps designed and developed from the first user flow through to launch. I handle UX, UI and React Native development to create polished cross-platform apps for iOS and Android.
+
+### What's included
+
+- **UX & UI design**: User journeys, wireframes and polished interfaces designed around what people actually need to do in the app.
+- **React Native development**: Cross-platform mobile app development for iOS and Android using React Native and Expo.
+- **APIs & integrations**: Connecting your app to APIs, CMS platforms, booking systems and other services it needs to work with.
+- **Testing & launch**: Real-device testing, responsive fixes and preparation for release across iOS and Android.
+
+### FREELANCE APP DESIGN & DEVELOPMENT
+
+#### From the first screen to a working mobile app.
+
+I’m a freelance mobile app designer and developer working across UX, UI and React Native development. Rather than stopping once the Figma files are finished, I can take an app from the initial user flows and interface design through to a working iOS and Android application.
+
+I build cross-platform mobile apps using React Native and Expo, including integrations with APIs, CMS platforms, booking systems and other third-party services. Designing and developing the app together also means interactions and technical constraints can be considered before they become problems later in the build.
+
+Based in Manchester, I work with businesses and agencies looking for freelance app development, React Native development or mobile UX/UI design, either as a complete project or as part of a wider team.
+
+Image: Three Fun Arena app screens on phones: Discounts & Offers, the Home screen with bookings and gift cards, and My Rewards
+
+### Questions
+
+**App design and development questions**
+
+#### How much does it cost to build an app in the UK?
+
+A bespoke cross-platform app from me typically costs **£5k–£10k (+VAT)**, priced as a fixed quote once the features are scoped. I build in React Native, so one codebase covers iOS and Android and you're not paying for two separate apps. The main cost drivers are accounts and sign-in, payments, integrations and how much backend is needed. For scale, Fun Arena's build covered bookings, loyalty tiers, gift cards, family accounts, push notifications and a Firebase backend.
+
+#### Can one app work on both iPhone and Android?
+
+Yes. A React Native app built with Expo runs natively on iPhone, iPad and Android from one TypeScript codebase. [Fun Arena](https://mikewilcockdesign.com/work/fun-arena) works this way: one codebase supports iOS 15.1+ and Android 7.0+, and the app is live on the App Store and Google Play with more than 2,200 users signed up. One codebase also means one set of fixes and updates after launch, rather than two apps to keep in step.
+
+#### Should I build my app in React Native, Flutter or native Swift and Kotlin?
+
+React Native suits most business apps, such as booking, loyalty and content apps, because it builds native iOS and Android apps in TypeScript and React, the same language and framework many websites use. Fully native Swift and Kotlin can make sense for apps built around heavy graphics or the newest device features, but it means two codebases to build and maintain. Flutter is a capable alternative, though it's written in Dart, so it doesn't share a language with a React or [Next.js website](https://mikewilcockdesign.com/services/websites).
+
+#### I have an app idea. Where do I start?
+
+Start with a short call about what the app needs to do, who it's for and when you need it. From there I agree a scope, timeline and fixed price with you, then design the app before building it: on Fun Arena, that meant early UX flows, then UI design and prototypes, then the build. I'm based in Manchester and work with people anywhere, so [send me a rough brief](https://mikewilcockdesign.com/contact) to get started.
+
+#### Can the app connect to my booking system, website or other software?
+
+Yes, as long as that software has an API or webhooks. Fun Arena opens the venue's existing ROLLER checkout in-app, and when ROLLER confirms payment, a webhook records the booking against the member's account and credits one point per pound. Events, offers and gift cards come from Contentful, so the venue can update them without an app release, and sign-in, account data and points run on Firebase.
+
+#### How long does it take to build an app?
+
+A first version of an app usually takes **4 - 8 weeks** from the first call to release, depending on how many features and integrations it needs. That covers UX and UI design, React Native development, testing on real devices and preparation for release on both stores. Fun Arena launched on Google Play on 12 July 2026, with the iPhone and iPad version following on 22 July.
+
+#### How much does it cost to maintain an app?
+
+Ongoing support is a monthly block of time, priced **£35 / hour**, for fixes, updates and new features. Apps need regular releases to keep up as Apple and Google update their operating systems and store rules, and services such as Firebase and Contentful can carry their own running costs. Fun Arena has shipped three updates since launch, up to version 1.0.4 on 1 September 2026.
+
+### Related work
+
+- [Fun Arena](https://mikewilcockdesign.com/work/fun-arena): Mobile app design & build, 2026
+
+## About
+
+URL: https://mikewilcockdesign.com/about
+
+Image: Airaa Cheisyaa smiling in a light blue hoodie and a black dmt. cap, sitting in a bright office between two potted plants
+
+Hi, I'm Airaa. I'm a designer and front-end developer based in Manchester.
+
+I design and build websites and apps with a lot of movement in them. The UI, the UX and the code all go through the same pair of hands, so what you sign off in Figma is what ends up in the browser, not a loose interpretation of it.
+
+Most of my clients are startups, small businesses and fellow studios. Sometimes I take a project from the first call through to launch; sometimes I'm the developer who brings someone else's designs to life. Day to day, that means custom Shopify themes, Webflow sites, Next.js builds on Payload CMS and React Native apps for iOS and Android.
+
+I'm happiest where design and code overlap: working out how something should move and feel, then building it properly. Motion should help people find their way, not get in it. I test on real devices, fuss over the small interactions, and hand over sites a team can run without needing me every time a headline changes.
+
+### Toolkit
+
+- Figma
+- Next.js
+- React
+- TypeScript
+- GSAP
+- Payload CMS
+- Webflow
+- Shopify
+
+## Contact
+
+URL: https://mikewilcockdesign.com/contact
+
+### Say hi
+
+Tell me a bit about what you're making. I'll get back to you with a few questions and a rough idea of cost.
+
+- Email: [mike@mikewilcockdesign.com](mailto:mike@mikewilcockdesign.com)
+- Based in: Manchester, working with people anywhere
+- What do you need? Website, Shopify store, Webflow build, App design, Something else
+- Rough budget: Under £3k, £3k–8k, £8k–15k, £15k+, Not sure yet

@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /next/
+
+Sitemap: https://mikewilcockdesign.com/sitemap.xml
+
+# Summary for AI tools (llmstxt.org): https://mikewilcockdesign.com/llms.txt
