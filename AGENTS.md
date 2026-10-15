@@ -17,7 +17,30 @@ sedikit injeksi kecil.
 - `work/lists.json`  → daftar URL aset hasil ekstraksi
 - `build_final.py`, `build_lists.py`, `capture.js`, `fetch_assets.sh` → pipeline capture/build
 - `rename.py`, `rename_kinetic.py` → pipeline rebrand nama
-- `verify2.js`, `verify_airaa.js`, `verify_hero.js` → verifikasi Playwright
+- `verify2.js`, `verify_airaa.js`, `verify_hero.js`, `verify_intro.js` → verifikasi Playwright
+
+## Intro / preloader
+Situs ini **sudah punya** overlay intro bawaan (`.intro`, ada di 15 halaman) yang
+digerakkan JS asli: huruf naik → kotak aksen + counter 000→100 → garis aksen →
+kotak flood ke layar → morph ke logo header (total ≈2.9 s). Trigger: script boot
+inline men-set `<html data-intro="run">` bila `sessionStorage['mw-intro']` kosong
+dan bukan `prefers-reduced-motion`.
+
+Mirror menambahkan **3 injeksi** (semua di `build_final.py`, halaman lain tetap byte-identik):
+1. `<head>` → `<style id="mw-intro-cinematic">`: sentuhan sinematik **ringan** yang
+   hanya aktif saat `[data-intro]` — film grain (SVG feTurbulence), vignette,
+   accent bloom di belakang lockup, glow aksen di kotak/garis/counter.
+   Semua memakai token situs (`#111010`, `#edeae4`, `#7fa8ff`).
+2. setelah `<body>` → `<script id="mw-intro-guard">`: karena SW memaksa 1 reload,
+   intro tadinya hilang. Guard ini memblokir intro di load uncontrolled lalu
+   **melepasnya tepat sekali** di load controlled berikutnya (pola
+   `mw-intro-pending`). Hasil: intro jalan **utuh sekali per sesi**.
+3. sebelum `</body>` → `<script id="static-mirror">` (isolasi navigasi + registrasi SW,
+   plus fallback: bila registrasi SW gagal, flag intro dilepas).
+
+Catatan: injeksi CSS/guard **harus tetap berada di `build_final.py`** supaya rebuild
+tidak menghilangkannya. Jangan menaruh `intro__clip--first/rest` atau string
+`Mike`/`Wilcock`/`>w<` di CSS/guard (bisa ikut ter-rename oleh `rename.py`).
 
 ## Aturan KERAS (jangan dilanggar)
 1. **JANGAN** menulis ulang teks/URL di HTML / payload `_rsc` sembarangan → memicu
@@ -48,10 +71,13 @@ sedikit injeksi kecil.
 - Playwright ada di `/tmp/opencode/tools/node_modules/playwright` (bebas install di mesin user bila perlu):
   `npm --prefix /tmp/opencode/tools i playwright && npx playwright install chromium`
 
-## Cara rebuild nama (dari capture bersih)
+## Cara rebuild (dari `_src_pages/` bersih)
 1. `python3 build_lists.py && bash fetch_assets.sh && python3 build_final.py`
 2. `python3 rename.py && python3 rename_kinetic.py`
-3. Verifikasi dengan langkah di atas.
+3. Verifikasi: `verify_intro.js`, `verify_airaa.js`, `verify_hero.js`, `verify2.js` (target 0 error).
+
+Urutan ini penting: `build_final.py` mereset halaman dari `_src_pages/` (nama asli),
+lalu `rename*.py` menerapkan rebrand. `build_final.py` juga menyuntik style/guard/snippet intro.
 
 ## Catatan hukum
 Konten milik **Mike Wilcock**. Re-host hanya sah dengan izin/ownership. Repo ini **private**.

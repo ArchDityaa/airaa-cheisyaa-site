@@ -143,7 +143,27 @@ Huruf hero (`intro__clip--first` / `intro__clip--rest`) dibangun ulang: `Airaa` 
 `MIKE@MIKEWILCOCKDESIGN.COM`. Bilang saja kalau mau diganti juga (butuh domain/email baru).
 Gambar OG/ikon yang memuat wordmark lama juga belum bisa diedit lewat teks.
 
-Script: `rename.py` (idempoten-tidak; jalankan sekali pada hasil capture bersih).
+Script: `rename.py` + `rename_kinetic.py` (jalankan sekali pada hasil build bersih).
+
+## 5c. Animasi intro (sentuhan sinematik)
+
+Situs aslinya **sudah punya** intro bawaan (overlay `.intro`, ada di 15 halaman):
+huruf naik → kotak aksen + counter `000→100` → garis aksen → kotak flood ke layar →
+morph ke logo header (≈2,9 detik). Mirror menambahkan **sentuhan sinematik ringan**
+tanpa mengubah konsep/warna:
+
+* **film grain** (SVG `feTurbulence`) + **vignette** di latar intro;
+* **accent bloom** lembut di belakang lockup;
+* **glow aksen** pada kotak, garis, dan counter;
+* semua hanya aktif saat `[data-intro]`, memakai token situs (`#111010`, `#edeae4`, `#7fa8ff`).
+
+Perbaikan penting: karena Service Worker memaksa 1 reload di kunjungan pertama,
+intro tadinya hilang. Sekarang intro dijamin **jalan utuh sekali per sesi**
+(script guard `mw-intro-guard`), dan otomatis **di-skip** bila
+`prefers-reduced-motion: reduce`.
+
+Ketiga injeksi ada di `build_final.py` (style `mw-intro-cinematic`, script
+`mw-intro-guard`, script `static-mirror`) — jangan dipindah, supaya rebuild tidak menghilangkannya.
 
 ## 6. Cara membangun ulang dari nol (kalau perlu update)
 
@@ -153,9 +173,12 @@ File pengerjaan ada di folder induk (bukan bagian dari `site/`):
 node capture.js            # 1. buka semua route pakai Playwright, rekam semua aset
 python3 build_lists.py     # 2. kumpulkan daftar URL aset
 bash fetch_assets.sh       # 3. unduh _next/, font, ikon, media → site/
-python3 build_final.py     # 4. buat HTML (identik + script) ke site/
+python3 build_final.py     # 4. buat HTML (identik + style/guard/snippet intro) ke site/
+python3 rename.py          # 5. rebrand nama (teks berurutan + wordmark)
+python3 rename_kinetic.py  # 6. rebrand huruf hero (data-char, DOM + payload RSC)
 ```
-Verifikasi: `node verify2.js` (menjalankan server 8099 → cek semua route, gambar, error).
+Verifikasi: `node verify_intro.js`, `node verify_airaa.js`, `node verify_hero.js`,
+`node verify2.js` (jalankan server lokal dulu, mis. `cd site && python3 serve.py 8080`).
 
 ## 7. Yang sudah diverifikasi
 
@@ -164,3 +187,5 @@ Verifikasi: `node verify2.js` (menjalankan server 8099 → cek semua route, gamb
 * 121 gambar & 23 video termuat **dari file lokal** (bukan dari server asli).
 * Navigasi antar-halaman berfungsi.
 * `_next/image`, Blob, pretty URL, dan pemblokiran analytics berjalan via `sw.js`.
+* Intro bawaan tampil **utuh sekali per sesi** (huruf → counter → flood aksen → morph logo),
+  di-skip pada navigasi berikutnya dan saat `prefers-reduced-motion: reduce`; 0 error.
